@@ -70,6 +70,7 @@ Five sample customers are added on every start.
 | GET    | `/api/info`                      | Application info (student ID, name, version)        | 200     | –         |
 | GET    | `/api/customers`                 | List all customers                                  | 200     | –         |
 | GET    | `/api/customers?name={text}`     | Filter by first **or** last name, case-insensitive  | 200     | –         |
+| GET    | `/api/customers/statistics`      | Total customers + contributor ID (added by partner) | 200     | –         |
 | GET    | `/api/customers/{id}`            | Get one customer                                    | 200     | 400, 404  |
 | POST   | `/api/customers`                 | Create a customer (returns `Location` header)       | 201     | 400       |
 | PUT    | `/api/customers/{id}`            | Update a customer                                   | 200     | 400, 404  |
@@ -263,6 +264,15 @@ Full list: [`doc/SCREENSHOTS.md`](doc/SCREENSHOTS.md).
 
 ![UI shows the customer created via the API](doc/14-ui-and-api-same-data.png)
 
+### GET /api/customers/statistics (added by partner's PR)
+
+![GET /api/customers/statistics](doc/15-statistics.png)
+
 ## Pull Requests
 
-<!-- List of Pull Requests merged into this project (e.g. GET /api/customers/statistics). -->
+Team collaboration: each partner added `GET /api/customers/statistics` to the other's repository through a Pull Request.
+
+| Direction | Pull Request | Author |
+|---|---|---|
+| Incoming (merged into this repo) | https://github.com/venya72348/First-Java-CRUD-REST/pull/1 | Vladyslav72920 (72920) |
+| Outgoing (my PR, merged into partner's repo) | https://github.com/Vladyslav72920/First-Java-CRUD-REST/pull/1 | venya72348 (72348) |

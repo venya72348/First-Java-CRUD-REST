@@ -3,9 +3,9 @@
 Screenshots to take for the "First Java CRUD – REST API Extension" assignment.
 Save them in this `doc/` folder with the file names below.
 
-Screenshots 01–14 were taken automatically (Playwright, headless Chromium) from the running app.
+Screenshots 01–15 were taken automatically (Playwright, headless Chromium) from the running app.
 API screenshots show the real `curl -i` output (status, headers, body), unchanged.
-15–16 are still to do after the partner's Pull Request.
+15 was taken after the partner's Pull Request was merged. 16 is not needed: the PR links are listed in the README instead.
 
 Tip: use `requests.http` in IntelliJ / VS Code, or `curl -i ...` in a terminal
 (`-i` shows the status code and headers, which should be visible in the screenshot).
@@ -26,5 +26,5 @@ Tip: use `requests.http` in IntelliJ / VS Code, or `curl -i ...` in a terminal
 | 12 | `12-error-404.png` | `GET /api/customers/999` → 404 with the JSON error body | [x] |
 | 13 | `13-error-400-validation.png` | `POST /api/customers` with blank firstName / bad email → 400 with `fieldErrors` | [x] |
 | 14 | `14-ui-and-api-same-data.png` | A customer created via `POST` is visible in the Vaadin grid (refresh the page) | [x] |
-| 15 | `15-statistics.png` | **Later**, after the partner's Pull Request is merged: `GET /api/customers/statistics` → 200 | [ ] |
-| 16 | `16-pull-request.png` | **Later**: the merged Pull Request on GitHub | [ ] |
+| 15 | `15-statistics.png` | After the partner's Pull Request is merged: `GET /api/customers/statistics` → 200 | [x] |
+| 16 | ~~`16-pull-request.png`~~ | ~~The merged Pull Request on GitHub~~ – not needed (PR links are in the README) | n/a |
